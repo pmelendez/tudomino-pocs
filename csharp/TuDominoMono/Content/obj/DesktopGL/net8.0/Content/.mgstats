@@ -1,0 +1,4 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"/home/pedro/projects/playground/tudomino-pocs/csharp/TuDominoMono/Content/bot.png","/home/pedro/projects/playground/tudomino-pocs/csharp/TuDominoMono/Content/bin/DesktopGL/Content/bot.xnb","TextureProcessor","Texture2DContent",208,16469,0.0021242
+"/home/pedro/projects/playground/tudomino-pocs/csharp/TuDominoMono/Content/GameFont.spritefont","/home/pedro/projects/playground/tudomino-pocs/csharp/TuDominoMono/Content/bin/DesktopGL/Content/GameFont.xnb","FontDescriptionProcessor","SpriteFontContent",2014,21529,0.1121519
+"/home/pedro/projects/playground/tudomino-pocs/csharp/TuDominoMono/Content/player.png","/home/pedro/projects/playground/tudomino-pocs/csharp/TuDominoMono/Content/bin/DesktopGL/Content/player.xnb","TextureProcessor","Texture2DContent",208,16469,0.067835
